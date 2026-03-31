@@ -29,7 +29,7 @@ export const casinos: Casino[] = [
     id: "casina",
     name: "Casina",
     slug: "casina",
-    logo: "/images/casinos/casina.png",
+    logo: "/images/casinos/casina.webp",
     rating: 98,
     votes: 4251,
     bonus: {
@@ -104,7 +104,7 @@ export const casinos: Casino[] = [
     id: "magneticslots",
     name: "MagneticSlots",
     slug: "magneticslots",
-    logo: "/images/casinos/magneticslots.png",
+    logo: "/images/casinos/magneticslots.svg",
     rating: 94,
     votes: 3421,
     bonus: {
@@ -154,7 +154,7 @@ export const casinos: Casino[] = [
     id: "corgibet",
     name: "Corgibet",
     slug: "corgibet",
-    logo: "/images/casinos/corgibet.png",
+    logo: "/images/casinos/corgibet.svg",
     rating: 92,
     votes: 2987,
     bonus: {

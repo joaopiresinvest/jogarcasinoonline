@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import type { Casino } from "@/data/casinos";
 
 function StarRating({ rating }: { rating: number }) {
@@ -33,8 +34,14 @@ export default function CasinoCard({ casino, index }: { casino: Casino; index: n
           <div className="flex flex-col sm:flex-row items-start sm:items-center gap-4">
             {/* Logo & Name */}
             <div className="flex items-center gap-3 min-w-0">
-              <div className="w-14 h-14 rounded-lg bg-gradient-to-br from-amber-500/20 to-purple-500/20 flex items-center justify-center text-2xl font-bold text-amber-400 shrink-0 border border-amber-500/20">
-                {casino.name.charAt(0)}
+              <div className="w-14 h-14 rounded-lg bg-gradient-to-br from-amber-500/20 to-purple-500/20 flex items-center justify-center shrink-0 border border-amber-500/20 overflow-hidden p-1.5">
+                <Image
+                  src={casino.logo}
+                  alt={`${casino.name} logo`}
+                  width={48}
+                  height={48}
+                  className="object-contain w-full h-full"
+                />
               </div>
               <div>
                 <div className="flex items-center gap-2">

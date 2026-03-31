@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import { notFound } from "next/navigation";
 import { casinos } from "@/data/casinos";
 import Breadcrumbs from "@/components/Breadcrumbs";
@@ -45,8 +46,14 @@ export default async function CasinoReviewPage({ params }: { params: Promise<{ s
       <div className="max-w-4xl mx-auto py-8">
         {/* Header */}
         <div className="flex flex-col sm:flex-row items-start gap-4 mb-8">
-          <div className="w-20 h-20 rounded-xl bg-gradient-to-br from-amber-500/20 to-purple-500/20 flex items-center justify-center text-3xl font-bold text-amber-400 border border-amber-500/20 shrink-0">
-            {casino.name.charAt(0)}
+          <div className="w-20 h-20 rounded-xl bg-gradient-to-br from-amber-500/20 to-purple-500/20 flex items-center justify-center border border-amber-500/20 shrink-0 overflow-hidden p-2">
+            <Image
+              src={casino.logo}
+              alt={`${casino.name} logo`}
+              width={64}
+              height={64}
+              className="object-contain w-full h-full"
+            />
           </div>
           <div className="flex-1">
             <div className="flex items-center gap-3 flex-wrap">
